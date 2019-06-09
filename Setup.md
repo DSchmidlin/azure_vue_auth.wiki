@@ -6,9 +6,11 @@ Once you clone this repo you will need the following pieces of information added
 - A Full Scope Value 
 
 After you have the above information you will need to save it into a .env.local file at the root of the project.  It should look like the example below.
-`VUE_APP_CLIENT_ID='APPGUIDHERE'
+`
+VUE_APP_CLIENT_ID='APPGUIDHERE'
 VUE_APP_AUTHORITY='https://login.microsoftonline.com/tfp/RESOURCENAMEHERE/FLOWNAMEHERE'
-VUE_APP_SCOPE_READ='FULLSCOPEVALUEHERE'`
+VUE_APP_SCOPE_READ='FULLSCOPEVALUEHERE'
+`
 
 Once you have created an application in Azure AD B2C you can the above information in the following locations
 ## Application id
