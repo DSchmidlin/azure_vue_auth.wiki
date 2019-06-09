@@ -10,7 +10,7 @@ Once you have created an application in Azure AD B2C you can the above informati
 ## Application id
 You can find your application id under the 'Applications' section.
 
-
+![appidlocation](https://github.com/DSchmidlin/azure_vue_auth/blob/master/docs/appidexample.png)
 
 ## Resource Name
 You can find the Resource Name under the overview section of Azure AD B2C
