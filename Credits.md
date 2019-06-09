@@ -1,0 +1,1 @@
+A big thank you to Sergey Migalnikov for (https://twitter.com/sergey_mig) for this article on [Vue.Js with Azure AD B2C integration](https://www.sergeydotnet.com/vuejs-with-azure-ad-b2c/) and to the @Azure-Samples team for the sample on [active-directory-b2c-javascript-msal-singlepageapp](https://github.com/Azure-Samples/active-directory-b2c-javascript-msal-singlepageapp)
