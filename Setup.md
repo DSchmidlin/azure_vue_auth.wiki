@@ -3,7 +3,7 @@ Once you clone this repo you will need the following pieces of information added
 - Your application id
 - Your Resource Name
 - Your B2C Flow Name
-- A Read scope
+- A Full Scope Value 
 
 Once you have created an application in Azure AD B2C you can the above information in the following locations
 
@@ -19,3 +19,7 @@ You can find the Resource Name under the overview section of Azure AD B2C
 ## B2C Flow Name
 The B2C Flow name can be found under the 'User Flows (Policies') section.  If you don't have one you may need to create one.
 ![flownamelocation](https://github.com/DSchmidlin/azure_vue_auth/blob/master/docs/flownameexample.png)
+
+## Read Scope
+Your application will need a scope when obtaining a token and when this example was created this scope needed to be created manually in the application section of the Azure AD B2C app.  First select your application from the application section of Azure AD B2C then select the 'Published Scopes' section.  I had to create a user.read scope for this example.  You will want to capture the Full Scope Value field of this scope for user later.
+![fullscopvaluelocation](https://github.com/DSchmidlin/azure_vue_auth/blob/master/docs/fullscopevalueexample.png)
