@@ -5,11 +5,17 @@ Once you clone this repo you will need the following pieces of information added
 - Your B2C Flow Name
 - A Read scope
 
+Once you have created an application in Azure AD B2C you can the above information in the following locations
+
 ## Application id
-Once you have created an application in Azure AD B2C you can find your application id under the 'Applications' section.
+You can find your application id under the 'Applications' section.
 
 ![appidlocation](https://github.com/DSchmidlin/azure_vue_auth/blob/master/docs/appidexample.png)
 
 ## Resource Name
 You can find the Resource Name under the overview section of Azure AD B2C
 ![resourcenamelocation](https://github.com/DSchmidlin/azure_vue_auth/blob/master/docs/resourcenamexample.png)
+
+## B2C Flow Name
+The B2C Flow name can be found under the 'User Flows (Policies') section.  If you don't have one you may need to create one.
+![flownamelocation](https://github.com/DSchmidlin/azure_vue_auth/blob/master/docs/flownameexample.png)
